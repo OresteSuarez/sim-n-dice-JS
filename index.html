@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simón Dice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Mantenemos nuestro contenedor principal para que todo quede centrado -->
+    <div class="contenedor">
+
+        <h1>Simón Dice</h1>
+        <p id="estado-juego" class="estado">Presiona Iniciar para jugar</p>
+
+        <!-- Cuadrícula para los 4 botones de colores -->
+        <div class="tablero-simon">
+            <div id="verde" class="boton-simon verde" data-color="verde"></div>
+            <div id="rojo" class="boton-simon rojo" data-color="rojo"></div>
+            <div id="amarillo" class="boton-simon amarillo" data-color="amarillo"></div>
+
+            <div id="azul" class="boton-simon azul" data-color="azul"></div>
+            <div id="naranja" class="boton-simon naranja" data-color="naranja"></div>
+            <div id="morado" class="boton-simon morado" data-color="morado"></div>
+
+            <div id="rosa" class="boton-simon rosa" data-color="rosa"></div>
+            <div id="cian" class="boton-simon cian" data-color="cian"></div>
+            <div id="blanco" class="boton-simon blanco" data-color="blanco"></div>
+        </div>
+
+        <button id="btn-iniciar">Iniciar Juego ▶️</button>
+
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

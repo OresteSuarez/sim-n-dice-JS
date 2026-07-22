@@ -1,0 +1,130 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1e2f;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.contenedor {
+    background-color: #2a2a40;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #00d2ff;
+    margin: 5px 0 0 0;
+    font-size: 32px;
+}
+
+.estado {
+    font-size: 18px;
+    font-weight: bold;
+    color: #a0a0b5;
+    margin: 0 0 10px 0;
+    min-height: 24px;
+}
+
+/* Configuramos la nueva cuadrícula de 3 columnas x 3 filas */
+.tablero-simon {
+    display: grid;
+    grid-template-columns: repeat(3, 90px);
+    grid-template-rows: repeat(3, 90px);
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+/* Apariencia base de los botones de color */
+.boton-simon {
+    border-radius: 20px;
+    /* Bordes bien redondeados */
+    cursor: pointer;
+    opacity: 0.5;
+    /* Se ven oscuros/apagados inicialmente */
+    transition: all 0.1s;
+    /* Transición rápida para los clics */
+}
+
+/* Paleta de 9 colores específicos */
+.verde {
+    background-color: #2ecc71;
+}
+
+.rojo {
+    background-color: #e74c3c;
+}
+
+.amarillo {
+    background-color: #f1c40f;
+}
+
+.azul {
+    background-color: #3498db;
+}
+
+.naranja {
+    background-color: #e67e22;
+}
+
+.morado {
+    background-color: #9b59b6;
+}
+
+.rosa {
+    background-color: #ff9ff3;
+}
+
+.cian {
+    background-color: #00d2d3;
+}
+
+.blanco {
+    background-color: #f5f6fa;
+}
+
+/* Un blanco humo para que no deslumbre */
+
+/* Efecto al pasar el ratón */
+.boton-simon:hover {
+    opacity: 0.7;
+}
+
+/* ESTA ES LA MAGIA: Clase que inyectaremos con JS para que el botón brille */
+.iluminado {
+    opacity: 1 !important;
+    /* El !important sobreescribe cualquier otra opacidad */
+    transform: scale(1.05);
+    /* El botón se hace un 5% más grande */
+    box-shadow: 0 0 20px currentColor;
+    /* Genera un brillo del mismo color del botón */
+}
+
+/* Botón de control general */
+#btn-iniciar {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #00d2ff;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+    font-weight: bold;
+}
+
+#btn-iniciar:hover {
+    background-color: #00d2ff;
+    color: #1e1e2f;
+}
